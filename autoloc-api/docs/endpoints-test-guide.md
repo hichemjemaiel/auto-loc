@@ -33,12 +33,12 @@ Pour respecter les relations de clés étrangères (ex: `Employe` attaché à un
 - **Méthode** : `POST`
 - **Body** :
 ```json
-{
-  "nom": "Agence Tunis Centre",
-  "ville": "Tunis",
-  "adresse": "Avenue Habib Bourguiba, Tunis",
-  "telephone": "+21671000111"
-}
+    {
+      "nom": "Agence Tunis Centre",
+      "ville": "Tunis",
+      "adresse": "Avenue Habib Bourguiba, Tunis",
+      "telephone": "+21671000111"
+    }
 ```
 - **cURL** :
 ```bash
