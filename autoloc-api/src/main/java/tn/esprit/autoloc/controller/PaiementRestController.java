@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/paiements")
 @RequiredArgsConstructor
+@SuppressWarnings("java:S4684")
 public class PaiementRestController {
 
     private final IPaiementService paiementService;

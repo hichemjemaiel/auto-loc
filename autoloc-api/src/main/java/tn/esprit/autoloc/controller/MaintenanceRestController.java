@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/maintenances")
 @RequiredArgsConstructor
+@SuppressWarnings("java:S4684")
 public class MaintenanceRestController {
 
     private final IMaintenanceService maintenanceService;

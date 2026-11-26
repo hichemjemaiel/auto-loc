@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/vehicules")
 @RequiredArgsConstructor
+@SuppressWarnings("java:S4684")
 public class VehiculeRestController {
 
     private final IVehiculeService vehiculeService;

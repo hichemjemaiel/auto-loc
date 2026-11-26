@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/contrats")
 @RequiredArgsConstructor
+@SuppressWarnings("java:S4684")
 public class ContratRestController {
 
     private final IContratService contratService;

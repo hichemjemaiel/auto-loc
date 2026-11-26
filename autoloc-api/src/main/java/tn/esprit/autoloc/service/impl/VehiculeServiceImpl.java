@@ -1,6 +1,5 @@
 package tn.esprit.autoloc.service.impl;
 
-import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import tn.esprit.autoloc.entity.Agence;
 import tn.esprit.autoloc.entity.Equipement;
@@ -13,12 +12,13 @@ import tn.esprit.autoloc.service.IVehiculeService;
 import java.util.List;
 
 @Service
-
 public class VehiculeServiceImpl implements IVehiculeService {
+
+    private static final String VEHICULE_INTROUVABLE = "Vehicule introuvable";
 
     private final VehiculeRepository vehiculeRepository;
     private final AgenceRepository agenceRepository;
-    private final EquipementRepository equipementRepository ;
+    private final EquipementRepository equipementRepository;
 
     public VehiculeServiceImpl(VehiculeRepository vehiculeRepository, AgenceRepository agenceRepository, EquipementRepository equipementRepository) {
         this.vehiculeRepository = vehiculeRepository;
@@ -56,7 +56,7 @@ public class VehiculeServiceImpl implements IVehiculeService {
 
         Vehicule vehicule = vehiculeRepository.findById(idVehicule)
                 .orElseThrow(() ->
-                        new RuntimeException("Vehicule introuvable"));
+                        new RuntimeException(VEHICULE_INTROUVABLE));
 
         Agence agence = agenceRepository.findById(idAgence)
                 .orElseThrow(() ->
@@ -71,7 +71,7 @@ public class VehiculeServiceImpl implements IVehiculeService {
 
         Vehicule vehicule = vehiculeRepository.findById(idVehicule)
                 .orElseThrow(() ->
-                        new RuntimeException("Vehicule introuvable"));
+                        new RuntimeException(VEHICULE_INTROUVABLE));
 
         Equipement equipement = equipementRepository.findById(idEquipement)
                 .orElseThrow(() ->
@@ -88,7 +88,7 @@ public class VehiculeServiceImpl implements IVehiculeService {
 
         Vehicule vehicule = vehiculeRepository.findById(idVehicule)
                 .orElseThrow(() ->
-                        new RuntimeException("Vehicule introuvable"));
+                        new RuntimeException(VEHICULE_INTROUVABLE));
 
         Equipement equipement = equipementRepository.findById(idEquipement)
                 .orElseThrow(() ->
